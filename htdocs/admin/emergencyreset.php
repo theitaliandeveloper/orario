@@ -79,7 +79,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 </head>
 <body>
     <!-- Navbar -->
-    <nav class="navbar navbar-expand-md bg-primary shadow-sm rounded-bottom mb-4 px-3 text-light">
+    <nav class="navbar navbar-expand-md bg-primary shadow-sm rounded-bottom mb-4 px-3 text-light sticky-top">
         <div class="container-fluid">
             <a class="navbar-brand fw-bold text-reset text-wrap text-break d-block" href="index.php">
                 <i class="bi bi-clock"></i>&nbsp;

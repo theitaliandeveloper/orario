@@ -54,7 +54,7 @@ if (schema_update_required($conn) && MANDATORY_SCHEMA_UPDATE) {
 </head>
 <body>
   <!-- Navbar -->
-  <nav class="navbar navbar-expand-md bg-primary shadow-sm rounded-bottom mb-4 px-3 text-light">
+  <nav class="navbar navbar-expand-md bg-primary shadow-sm rounded-bottom mb-4 px-3 text-light sticky-top">
       <div class="container-fluid">
           <a class="navbar-brand fw-bold text-reset text-wrap text-break d-block" href="index.php">
               <i class="bi bi-clock"></i>&nbsp;

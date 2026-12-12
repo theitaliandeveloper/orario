@@ -31,7 +31,7 @@ if (!app_setting('MAINTENANCE')) {
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
 </head>
 <body>
-    <nav class="navbar navbar-expand-md bg-primary shadow-sm rounded-bottom mb-4 px-3 text-light">
+    <nav class="navbar navbar-expand-md bg-primary shadow-sm rounded-bottom mb-4 px-3 text-light sticky-top">
         <div class="container-fluid">
             <a class="navbar-brand fw-bold text-reset text-wrap text-break d-block" href="index.php">
                 <i class="bi bi-clock"></i>&nbsp;
